@@ -1,0 +1,4 @@
+{
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "postCreateCommand": "date > auto-run.txt; test -n \"$GITHUB_TOKEN\" && echo \"token variable is set\" >> auto-run.txt"
+}
